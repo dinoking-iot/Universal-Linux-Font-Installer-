@@ -1,16 +1,24 @@
-🛡️ Universal Safe Font Installer & Diagnostics (install_fonts_universal.sh v3.2)
+# 🛡️ Universal Safe Font Installer & Diagnostics (install_fonts_universal.sh v3.2)
 
-EN: A smart, zero-root font installer and diagnostic tool for any Linux distribution (built with BigLinux in mind, compatible with Arch, Debian/Ubuntu, Fedora, openSUSE, and immutable distros).
+> EN: A smart, zero-root font installer and diagnostic tool for any Linux distribution (built with BigLinux in mind, compatible with Arch, Debian/Ubuntu, Fedora, openSUSE, and immutable distros).
 
-VI: Trình cài đặt font an toàn và công cụ chẩn đoán lỗi font không cần quyền root dành cho mọi bản phân phối Linux (tối ưu cho BigLinux, tương thích tốt với Arch, Debian/Ubuntu, Fedora, openSUSE và các hệ thống bất biến).
+> VI: Trình cài đặt font an toàn và công cụ chẩn đoán lỗi font không cần quyền root dành cho mọi bản phân phối Linux (tối ưu cho BigLinux, tương thích tốt với Arch, Debian/Ubuntu, Fedora, openSUSE và các hệ thống bất biến).
+
+---
 
 🚨 Why This Exists / Tại sao cần công cụ này?
+
+---
 
 EN: Bulk-installing thousands of design or legacy Vietnamese (VNI/TCVN) fonts on Linux frequently breaks browser UIs (Brave, Chrome) and system menus. Many custom fonts declare Arial or Helvetica in their internal metadata (font spoofing), tricking fontconfig into rendering web pages and interfaces in unreadable decorative or symbol glyphs.
 
 VI: Việc cài hàng loạt font thiết kế hoặc font Việt hóa cũ (VNI/TCVN) trên Linux thường làm hỏng giao diện trình duyệt (Brave, Chrome) và hệ thống. Nhiều font tự khai báo tên nội bộ là Arial hoặc Helvetica (mạo danh font), đánh lừa fontconfig khiến toàn bộ chữ trên giao diện biến thành ký tự trang trí khó đọc.
 
+---
+
 ✨ Key Features / Tính năng nổi bật
+
+---
 
 • 🔍 Static & Behavioral Preflight Audit / Kiểm tra tĩnh & mô phỏng hành vi:
 
@@ -48,8 +56,11 @@ EN: Runs strictly as the current user (never root) and includes a clean --uninst
 
 VI: Chỉ hoạt động trong không gian người dùng hiện tại (tuyệt đối không chạy root) và hỗ trợ gỡ bỏ sạch sẽ qua lệnh --uninstall.
 
+---
+
 🚀 Usage / Hướng dẫn sử dụng
 
+---
 
 1. First Run / Chạy lần đầu tiên
 
@@ -96,6 +107,8 @@ Additional Flags / Tùy chọn bổ sung:
 • Core / Bắt buộc: bash, fontconfig (fc-scan, fc-match, fc-list, fc-cache)
 
 • Optional (Recommended) / Khuyên dùng: python3 (deep SFNT metadata audit / kiểm tra sâu cấu trúc font), zenity (GUI dialogs / giao diện đồ họa), unzip / p7zip / unrar (archive extraction / giải nén).
+
+---
 
 Download here 
 https://github.com/dinoking-iot/Universal-Linux-Font-Installer-/releases/tag/installfontsuniversal
