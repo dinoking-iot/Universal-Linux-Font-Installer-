@@ -3,7 +3,7 @@
 <p>
 <img src="https://img.shields.io/badge/Platform-All_Linux_Distros-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Platform" />
 <img src="https://img.shields.io/badge/Protection-Deep_UI_Anti--Spoofing-1D99F3?style=for-the-badge" alt="Protection" />
-<img src="https://img.shields.io/badge/Version-v3.2-blue?style=for-the-badge" alt="Version" />
+<img src="https://img.shields.io/github/v/release/dinoking-iot/universal-linux-font-installer-?style=for-the-badge&label=Version&color=blue&display_name=release"  alt="Version" />
 <img src="https://img.shields.io/badge/UI-Zenity_GUI_%2B_CLI-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="UI" />
 <img src="https://img.shields.io/badge/Root-Not_Required-orange?style=for-the-badge" alt="Root" />
 </p>
@@ -66,13 +66,15 @@
    
 3. Clean Removal / Gỡ bỏ hoàn toàn: Run the script with the uninstall flag anytime to restore your original system setup cleanly. (Chạy kèm tham số gỡ bỏ bất cứ lúc nào để khôi phục nguyên trạng hệ thống.)
 
- 
+---
+
 <div align="center">
 <a href="https://github.com/dinoking-iot/Universal-Linux-Font-Installer-/releases/latest">
 <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
 </a>
 </div>
 
+---
 
 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
